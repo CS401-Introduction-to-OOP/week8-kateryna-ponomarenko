@@ -17,7 +17,10 @@ public class Parcel : DeliveryItem
 
     public override void PrintInfo()
     {
-        Console.WriteLine($"Traking number is {TrackingNumber}, Weight is {Weight} kg, Dimensions is {Dimensions}");
+        base.PrintInfo();
+        Console.WriteLine($" Dimensions is {Dimensions}");
 
     }
+    
+    
 }
